@@ -1,19 +1,125 @@
 <!doctype html>
-<html lang="en">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#160101" />
-    <meta name="description" content="Exotica Cola launch page." />
-    <title>Exotica Cola | Exoticatropi</title>
+    <meta name="theme-color" content="#f8fbf4" />
+    <meta
+      name="description"
+      content="Exotica Tropik ön tanıtım sitesi: tropik ferahlık, egzotik tatlar ve modern ambalaj."
+    />
+    <title>Exotica Tropik | Tropik Ferahlık</title>
     <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="preload" as="image" href="/assets/exotica-logo.png" />
+    <link rel="preload" as="image" href="/assets/showcase/hero-cans.png" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
-    <main class="logo-page" aria-label="Exotica Cola">
-      <h1>Exotica Cola</h1>
-      <img class="center-logo" src="/assets/exotica-logo.png" alt="Exotica" />
+    <header class="site-header" aria-label="Exotica Tropik">
+      <a class="brand" href="/" aria-label="Exotica Tropik ana sayfa">
+        Exotica <span>Tropik</span>
+      </a>
+      <nav aria-label="Sayfa bölümleri">
+        <a href="#tatlar">Tatlar</a>
+        <a href="#enerji">Enerji</a>
+        <a class="nav-cta" href="#kesfet">Keşfet</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="kesfet">
+        <div class="hero-copy">
+          <h1><span>Tropik</span> ferahlığın yeni hali</h1>
+          <p>
+            Egzotik meyvelerin buluştuğu eşsiz tat, her yudumda ferahlık ve
+            enerji sunar.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#tatlar">Keşfet</a>
+            <a class="button secondary" href="#urunler">Ürünler</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Exotica Tropik kutuları">
+          <img src="/assets/showcase/hero-cans.png" alt="Exotica Tropik kutu içecekleri" />
+        </div>
+      </section>
+
+      <section class="story-panel" id="urunler">
+        <div class="story-photo">
+          <img src="/assets/showcase/lifestyle-can.png" alt="Exotica Tropik kutusu ve buzlu bardak" />
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">Exotica Tropik</p>
+          <h2>Taze tat. Tropik enerji.</h2>
+          <p>
+            Canlı meyve aromaları, modern tasarım ve yüksek kalite bir arada.
+            Exotica, günün her anında ferahlatır, enerji katar, seni sen yapan
+            anlara eşlik eder.
+          </p>
+          <div class="feature-grid">
+            <article>
+              <span class="feature-icon citrus" aria-hidden="true"></span>
+              <h3>Egzotik tatlar</h3>
+              <p>Meyve ve bitkilerden ilham veren dengeli aromalar.</p>
+            </article>
+            <article>
+              <span class="feature-icon bolt" aria-hidden="true"></span>
+              <h3>Canlandırıcı etki</h3>
+              <p>Enerji verir, açar; her yudumda ferahlık.</p>
+            </article>
+            <article>
+              <span class="feature-icon leaf" aria-hidden="true"></span>
+              <h3>Modern ambalaj</h3>
+              <p>Dikkat çeken tasarım, premium kalite.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="flavors" id="tatlar">
+        <div class="section-title">
+          <span aria-hidden="true"></span>
+          <h2>Meyvelerden gelen ferahlık</h2>
+          <span aria-hidden="true"></span>
+        </div>
+        <div class="flavor-grid">
+          <article class="flavor-card">
+            <img src="/assets/showcase/lime-card.png" alt="Lime aromalı Exotica görseli" />
+            <div>
+              <h3>Lime ferahligi</h3>
+              <p>Canlandırıcı lime aroması ile ferah bir dokunuş.</p>
+              <a href="#enerji" aria-label="Lime ferahlığını keşfet">→</a>
+            </div>
+          </article>
+          <article class="flavor-card orange">
+            <img src="/assets/showcase/orange-card.png" alt="Narenciye aromalı Exotica görseli" />
+            <div>
+              <h3>Narenciye patlamasi</h3>
+              <p>Portakal taze sıkılmış gibi tropik bir lezzet şöleni.</p>
+              <a href="#enerji" aria-label="Narenciye patlamasını keşfet">→</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="moments">
+        <div class="section-title">
+          <span aria-hidden="true"></span>
+          <h2>Her anında seninle</h2>
+          <span aria-hidden="true"></span>
+        </div>
+        <div class="moment-grid">
+          <article class="moment-card">
+            <img src="/assets/showcase/nature-can.png" alt="Doğada Exotica kutusu" />
+          </article>
+          <article class="moment-card">
+            <img src="/assets/showcase/silver-can.png" alt="Gümüş Exotica enerji kutusu" />
+          </article>
+        </div>
+      </section>
+
+      <section class="energy" id="enerji">
+        <img src="/assets/showcase/energy-banner.png" alt="Exotica enerji içeceği tanıtım bannerı" />
+      </section>
     </main>
   </body>
 </html>
