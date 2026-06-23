@@ -1,0 +1,12 @@
+# Exotica Tropik
+
+> German one-page product introduction site for Exotica Tropik, a tropical refreshment drink brand.
+
+## Pages
+
+- [Homepage](https://www.exoticatropi.de/): Product introduction, flavor highlights, lifestyle moments, and energy drink section.
+
+## Notes
+
+- Primary language: German
+- Site type: Static landing page
